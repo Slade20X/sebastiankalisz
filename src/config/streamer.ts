@@ -61,7 +61,7 @@ export const streamerConfig = {
 
   kickUrl: 'https://kick.com/sebastiankaliszz',
   youtubeUrl: 'https://www.youtube.com/channel/UC_AGnJ095ghPMUEQKlo7pqg',
-  discordUrl: 'https://discord.gg/4s3GTGtm8k',
+  discordUrl: 'https://discord.gg/YKKjzxrygH',
   instagramUrl: 'https://www.instagram.com/sebastiankalisz_/',
 
   stats: {
@@ -71,7 +71,7 @@ export const streamerConfig = {
   },
 
   socialStats: [
-    { id: 'discord', label: 'osób na Discordzie', value: '12,400+', icon: 'discord', url: 'https://discord.gg/4s3GTGtm8k', followers: '500+' },
+    { id: 'discord', label: 'osób na Discordzie', value: '12,400+', icon: 'discord', url: 'https://discord.gg/YKKjzxrygH', followers: '500+' },
     { id: 'kick', label: 'obserwujących na Kick', value: '38,200+', icon: 'kick', url: 'https://kick.com/sebastiankaliszz', followers: '700+' },
     { id: 'youtube', label: 'subskrybentów YouTube', value: '54,900+', icon: 'youtube', url: 'https://www.youtube.com/channel/UC_AGnJ095ghPMUEQKlo7pqg', followers: '7,100+' },
     { id: 'instagram', label: 'obserwujących na Instagramie', value: '21,700+', icon: 'instagram', url: 'https://www.instagram.com/sebastiankalisz_/', followers: '68,700+' },

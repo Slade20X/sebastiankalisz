@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="pl">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/vite.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>ADONIS - Streamer | Giveaway, Bonusy, Skiny</title>
+    
+    <!-- ============================================ -->
+    <!-- 🔽 FAVICON - LOGO W ZAKŁADCE 🔽 -->
+    <!-- ============================================ -->
+    <!-- Standardowy favicon -->
+    <link rel="icon" type="image/jpeg" href="/avatar.jpg" />
+    <link rel="icon" type="image/png" sizes="32x32" href="/avatar.jpg" />
+    <link rel="icon" type="image/png" sizes="16x16" href="/avatar.jpg" />
+    <link rel="shortcut icon" href="/avatar.jpg" />
+    
+    <!-- Dla Apple/iOS -->
+    <link rel="apple-touch-icon" href="/avatar.jpg" />
+    
+    <!-- ============================================ -->
+    <!-- 🔽 OG IMAGE - WIDOCZNY PRZY WYSZUKIWANIU 🔽 -->
+    <!-- ============================================ -->
+    <meta property="og:title" content="ADONIS - Streamer CS2 | Giveaway, Bonusy, Skiny" />
+    <meta property="og:description" content="Bonusy, giveaway ze skinami, streamy i najnowsze informacje — wszystko w jednym miejscu." />
+    <meta property="og:image" content="https://wackija.pl/avatar.jpg" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://wackija.pl" />
+    
+    <!-- Twitter Card -->
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="WACKIJA - Streamer CS2 | Giveaway, Bonusy, Skiny" />
+    <meta name="twitter:description" content="Bonusy, giveaway ze skinami, streamy i najnowsze informacje — wszystko w jednym miejscu." />
+    <meta name="twitter:image" content="https://wackija.pl/avatar.jpg" />
+    <!-- ============================================ -->
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  </head>
+  <body>
+    <div id="root"></div>
+
+    <!-- MUZYKA -->
+    <audio id="bg-music" loop style="display:none; position:absolute; left:-9999px;">
+      <source src="/muzykaa.mp3" type="audio/mpeg">
+    </audio>
+
+    <script>
+      (function() {
+        const audio = document.getElementById('bg-music');
+        if (!audio) return;
+        
+        audio.volume = 0.1;
+
+        function startMusic() {
+          audio.play()
+            .then(() => {
+              console.log('🎵 Muzyka gra!');
+            })
+            .catch((e) => {
+              console.log('❌ Błąd odtwarzania:', e.message);
+            });
+        }
+
+        startMusic();
+
+        if (audio.paused) {
+          console.log('⏳ Czekam na kliknięcie...');
+          const handleClick = () => {
+            startMusic();
+            document.removeEventListener('click', handleClick);
+            document.removeEventListener('touchstart', handleClick);
+          };
+          document.addEventListener('click', handleClick);
+          document.addEventListener('touchstart', handleClick);
+        }
+      })();
+    </script>
+
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>

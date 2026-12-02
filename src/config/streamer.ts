@@ -55,7 +55,7 @@ export const streamerConfig = {
     'https://i.imgur.com/Npxhdsy.jpeg',
   logo: 'M',
   creatorCode: 'ADONIS',
-  email: 'ADONIS@stormmedia.gg',
+  email: 'kontakt.skalisz@gmail.com',
   isLive: false,
   liveViewers: 1842,
 

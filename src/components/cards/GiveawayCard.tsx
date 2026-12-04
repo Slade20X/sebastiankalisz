@@ -95,7 +95,7 @@ export default function GiveawayCard({ skin, index, onJoin }: GiveawayCardProps)
             {/* Kod streamera */}
             <div className="mt-4 flex items-center justify-between rounded-xl border border-white/10 bg-black/20 px-4 py-2.5">
               <span className="text-[10px] font-bold uppercase tracking-wide text-gray-500">Kod streamera</span>
-              <span className="text-sm font-extrabold text-gradient-neon">{skin.isKnife ? '★ ' : ''}WACKIJA</span>
+              <span className="text-sm font-extrabold text-gradient-neon">{skin.isKnife ? '★ ' : ''}ADONIS</span>
             </div>
 
             <button
